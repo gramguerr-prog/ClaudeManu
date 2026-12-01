@@ -1,0 +1,32 @@
+[
+ {
+  "shape": "Conversational FAQ",
+  "theme": "atelier",
+  "axes": "light/roman-serif/cool",
+  "hero": "Corridor",
+  "nav": "masthead",
+  "footer": "index columns",
+  "imagery": "photographs",
+  "photos": [
+   "user: Manuel Gramunt at his desk"
+  ],
+  "entry": "heading announces itself",
+  "fingerprint": "faq-hang-switcher-record-index-card",
+  "sections": [
+   "Hero",
+   "Hang",
+   "Switcher",
+   "Statement+Table+FAQ",
+   "Index",
+   "Form card",
+   "Footer"
+  ],
+  "signature": "the founder hung as a matted print with his 1989 colegiación pencilled beneath",
+  "waived": [
+   "37"
+  ],
+  "prompt": "Web seria y sobria para Gramunt Abogados, Barcelona, con blog para SEO e IA",
+  "date": "2026-12-01",
+  "mode": "build"
+ }
+]
